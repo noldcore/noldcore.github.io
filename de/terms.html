@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#07111f" />
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/assets/site.webmanifest">
+  <meta name="description" content="Nutzungsbedingungen für NoldCore-Spiele, Websites, In-App-Käufe, virtuelle Gegenstände und digitale Inhalte." />
+  <meta property="og:title" content="NoldCore – Nutzungsbedingungen" />
+  <meta property="og:description" content="Bedingungen für die Nutzung von NoldCore-Spielen, Websites, In-App-Käufen, virtuellen Gegenständen und digitalen Inhalten." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/logo_NoldCore_01.png" />
+  <title>NoldCore – Nutzungsbedingungen</title>
+
+  <style>
+    :root {
+      --bg: #050a12;
+      --bg-soft: #07111f;
+      --card: rgba(13, 28, 50, 0.72);
+      --card-strong: rgba(18, 42, 75, 0.86);
+      --text: #edf6ff;
+      --muted: #96a8bd;
+      --blue: #1b8cff;
+      --blue-2: #55b7ff;
+      --line: rgba(116, 185, 255, 0.18);
+      --success: #67f5c8;
+      --warning: #ffd166;
+      --shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+      --radius: 28px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 15% 12%, rgba(27, 140, 255, 0.24), transparent 32rem),
+        radial-gradient(circle at 82% 18%, rgba(85, 183, 255, 0.14), transparent 28rem),
+        linear-gradient(135deg, var(--bg), #08182c 54%, #030712);
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent 75%);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      position: relative;
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 28px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+
+    .mark {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(85, 183, 255, 0.42);
+      border-radius: 14px;
+      background:
+        linear-gradient(145deg, rgba(27, 140, 255, 0.18), rgba(3, 7, 18, 0.72)),
+        radial-gradient(circle at 35% 25%, rgba(255,255,255,0.18), transparent 40%);
+      box-shadow: 0 0 38px rgba(27, 140, 255, 0.28);
+      overflow: hidden;
+    }
+
+    .brand-logo {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      padding: 4px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      padding: 10px 12px;
+      border-radius: 999px;
+      transition: 180ms ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+      background: rgba(255,255,255,0.07);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding: 68px 0 48px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 22px;
+      padding: 9px 13px;
+      color: var(--blue-2);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(13, 28, 50, 0.52);
+      backdrop-filter: blur(16px);
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .pulse {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--success);
+      box-shadow: 0 0 22px rgba(103, 245, 200, 0.72);
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 900px;
+      font-size: clamp(3.2rem, 8vw, 6.4rem);
+      line-height: 0.9;
+      letter-spacing: -0.085em;
+    }
+
+    .gradient-text {
+      display: block;
+      background: linear-gradient(90deg, #ffffff, #9ed5ff 45%, var(--blue));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      max-width: 780px;
+      margin: 26px 0 0;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2vw, 1.28rem);
+      line-height: 1.7;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 19px;
+      border: 1px solid rgba(85, 183, 255, 0.34);
+      border-radius: 999px;
+      font-weight: 800;
+      transition: 180ms ease;
+    }
+
+    .button.primary {
+      color: #02111f;
+      background: linear-gradient(135deg, var(--blue-2), var(--blue));
+      box-shadow: 0 16px 42px rgba(27, 140, 255, 0.32);
+    }
+
+    .button.secondary {
+      color: var(--text);
+      background: rgba(255,255,255,0.06);
+      backdrop-filter: blur(14px);
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+    }
+
+    section {
+      padding: 38px 0;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(2rem, 4vw, 3.15rem);
+      line-height: 1;
+      letter-spacing: -0.055em;
+    }
+
+    h3 {
+      margin: 0 0 12px;
+      color: var(--text);
+      font-size: 1.22rem;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .section-heading p {
+      max-width: 560px;
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .grid.two-columns {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid.single-column {
+      grid-template-columns: 1fr;
+    }
+
+    .card,
+    .policy-card {
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--card);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.24);
+      backdrop-filter: blur(18px);
+    }
+
+    .policy-card.strong {
+      background: var(--card-strong);
+      box-shadow: var(--shadow);
+    }
+
+    .card strong,
+    .policy-card strong {
+      display: block;
+      margin-bottom: 12px;
+      font-size: 1.18rem;
+      letter-spacing: -0.02em;
+    }
+
+    .card p,
+    .policy-card p,
+    .policy-card li {
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .policy-card p {
+      margin: 0 0 14px;
+    }
+
+    .policy-card p:last-child,
+    .policy-card ul:last-child,
+    .policy-card ol:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-card ul,
+    .policy-card ol {
+      margin: 0 0 14px;
+      padding-left: 1.25rem;
+    }
+
+    .policy-card li + li {
+      margin-top: 8px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0 0;
+    }
+
+    .tag {
+      padding: 8px 10px;
+      color: var(--blue-2);
+      border: 1px solid rgba(85,183,255,0.24);
+      border-radius: 999px;
+      background: rgba(27,140,255,0.09);
+      font-size: 0.86rem;
+      font-weight: 750;
+    }
+
+    .toc {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .toc a {
+      display: block;
+      padding: 12px 14px;
+      color: var(--muted);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(255,255,255,0.04);
+      transition: 180ms ease;
+    }
+
+    .toc a:hover {
+      color: var(--text);
+      background: rgba(255,255,255,0.08);
+      transform: translateY(-1px);
+    }
+
+    .notice {
+      border-color: rgba(255, 209, 102, 0.32);
+      background:
+        linear-gradient(135deg, rgba(255, 209, 102, 0.08), rgba(13, 28, 50, 0.72));
+    }
+
+    .notice strong {
+      color: var(--warning);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border-radius: 18px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    th,
+    td {
+      padding: 14px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+
+    th {
+      color: var(--text);
+      background: rgba(27, 140, 255, 0.1);
+      font-size: 0.92rem;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    code {
+      padding: 2px 6px;
+      color: var(--blue-2);
+      border: 1px solid rgba(85,183,255,0.24);
+      border-radius: 8px;
+      background: rgba(27,140,255,0.08);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 0.92em;
+    }
+
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 46px 0 56px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      margin-top: 54px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .footer a,
+    .policy-card a,
+    .card a {
+      color: var(--text);
+      border-bottom: 1px solid rgba(85,183,255,0.38);
+    }
+
+    @media (max-width: 880px) {
+      .nav {
+        align-items: flex-start;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 42px;
+      }
+
+      .grid,
+      .grid.two-columns,
+      .toc {
+        grid-template-columns: 1fr;
+      }
+
+      .section-heading,
+      .footer {
+        display: block;
+      }
+
+      .section-heading p,
+      .footer-links {
+        margin-top: 18px;
+      }
+
+      table,
+      thead,
+      tbody,
+      th,
+      td,
+      tr {
+        display: block;
+      }
+
+      thead {
+        display: none;
+      }
+
+      tr {
+        border-bottom: 1px solid var(--line);
+      }
+
+      tr:last-child {
+        border-bottom: 0;
+      }
+
+      td {
+        border-bottom: 0;
+        padding: 10px 0;
+      }
+
+      td::before {
+        content: attr(data-label);
+        display: block;
+        margin-bottom: 4px;
+        color: var(--text);
+        font-weight: 800;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .card,
+      .policy-card {
+        animation: float-in 700ms ease both;
+      }
+    }
+
+    @keyframes float-in {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+  <link rel="canonical" href="https://noldcore.com/de/terms.html" />
+  <link rel="alternate" hreflang="en" href="https://noldcore.com/terms.html" />
+  <link rel="alternate" hreflang="de" href="https://noldcore.com/de/terms.html" />
+  <link rel="alternate" hreflang="x-default" href="https://noldcore.com/terms.html" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <link rel="stylesheet" href="/assets/language.css" />
+  <script src="/assets/language.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="nav" aria-label="Hauptnavigation">
+      <a class="brand" href="/de/" aria-label="NoldCore Startseite">
+        <span class="mark" aria-hidden="true">
+          <img class="brand-logo" src="/assets/logo_NoldCore_02.png" alt="" />
+        </span>
+        <span>NoldCore</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Seitenabschnitte">
+        <a href="/de/">Startseite</a>
+        <a href="#summary">Übersicht</a>
+        <a href="#purchases">Käufe</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+      <nav class="language-switch" aria-label="Sprachauswahl">
+        <a href="/de/terms.html?lang=de" data-language="de" lang="de" hreflang="de" aria-label="Deutsch" aria-current="page">DE</a>
+        <a href="/terms.html?lang=en" data-language="en" lang="en" hreflang="en" aria-label="English">EN</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <span class="eyebrow"><span class="pulse"></span> Nutzungsbedingungen</span>
+          <h1 id="hero-title">
+            Nutzungsbedingungen.
+            <span class="gradient-text">Faires Spiel, klare Regeln.</span>
+          </h1>
+          <p>
+            Diese Nutzungsbedingungen erläutern die Grundregeln für die Nutzung von NoldCore-Spielen, einschließlich Worldcoil, der Website, In-App-Käufen, Belohnungen und anderen digitalen Inhalten.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="mailto:support@noldcore.com">Support kontaktieren</a>
+            <a class="button secondary" href="/de/cargoportidle/privacy-policy.html">Datenschutzerklärung</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="summary" aria-labelledby="summary-title">
+        <div class="section-heading">
+          <h2 id="summary-title">Übersicht</h2>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <strong>Store-Käufe</strong>
+            <p>In-App-Käufe werden je nach Gerät und Vertriebsweg über den Apple App Store oder Google Play abgewickelt.</p>
+          </article>
+          <article class="card">
+            <strong>Digitale Inhalte</strong>
+            <p>Virtuelle Währungen, Spiel-Booster, Spielgegenstände und vergleichbare digitale Inhalte können ausschließlich im jeweiligen Spiel verwendet werden und haben keinen realen Geldwert.</p>
+          </article>
+          <article class="card">
+            <strong>Erstattungen</strong>
+            <p>Erstattungsanfragen, Zahlungsprobleme, Abrechnungssupport und Rückbuchungen werden grundsätzlich von Apple oder Google nach den jeweils geltenden Store-Bedingungen bearbeitet.</p>
+          </article>
+        </div>
+
+        <div class="policy-card strong" style="margin-top: 18px;">
+          <strong>Zuletzt aktualisiert: 30. September 2026</strong>
+          <p>
+            Diese Nutzungsbedingungen sind bewusst kompakt gehalten. Sie schränken keine zwingenden Verbraucherrechte ein, die nach Ihrem örtlich geltenden Recht bestehen können, und gelten zusammen mit den Regeln der Plattform oder des App-Stores, von dem Sie das Spiel heruntergeladen haben.
+          </p>
+          <div class="toc" aria-label="Inhaltsverzeichnis der Nutzungsbedingungen">
+            <a href="#provider">1. Anbieter</a>
+            <a href="#scope">2. Geltungsbereich</a>
+            <a href="#license">3. Lizenz</a>
+            <a href="#purchases">4. In-App-Käufe</a>
+            <a href="#virtual-items">5. Virtuelle Gegenstände</a>
+            <a href="#refunds">6. Erstattungen</a>
+            <a href="#ads">7. Werbung und Belohnungen</a>
+            <a href="#rules">8. Faire Nutzung</a>
+            <a href="#availability">9. Verfügbarkeit</a>
+            <a href="#liability">10. Haftung</a>
+            <a href="#privacy">11. Datenschutz</a>
+            <a href="#changes">12. Änderungen</a>
+            <a href="#contact">13. Kontakt</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="provider" aria-labelledby="provider-title">
+        <div class="section-heading">
+          <h2 id="provider-title">1. Anbieter und Kontakt</h2>
+        </div>
+
+        <div class="grid two-columns">
+          <article class="policy-card">
+            <h3>Anbieter</h3>
+            <p><strong>NoldCore</strong><br />Inhaber: Christof Ewald Nolden</p>
+            <p>
+              Franz-von-Sales-Straße 4<br />
+              52531 Übach-Palenberg<br />
+              Deutschland
+            </p>
+            <p>
+              NoldCore bietet Mobile Games, Websites, Support-Seiten, Datenschutzinformationen, app-ads.txt-Informationen und damit verbundene digitale Dienste an.
+            </p>
+          </article>
+
+          <article class="policy-card">
+            <h3>Kontakt</h3>
+            <p>
+              Support: <a href="mailto:support@noldcore.com">Support kontaktieren</a><br />
+              Datenschutzanfragen: <a href="mailto:privacy@noldcore.com">Datenschutzanfrage stellen</a>
+            </p>
+            <p>
+              Bei Problemen mit Käufen nutzen Sie bitte zuerst die Erstattungs- und Abrechnungsmöglichkeiten des Apple App Store oder von Google Play.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="scope" aria-labelledby="scope-title">
+        <div class="section-heading">
+          <h2 id="scope-title">2. Geltungsbereich dieser Nutzungsbedingungen</h2>
+        </div>
+
+        <div class="policy-card">
+          <p>Diese Nutzungsbedingungen gelten für:</p>
+          <ul>
+            <li>NoldCore-Mobile-Games, einschließlich Cargo Port Idle und Worldcoil.</li>
+            <li>NoldCore-Websites und rechtliche Informationsseiten.</li>
+            <li>Die im jeweiligen Spiel tatsächlich angebotenen Funktionen, etwa Spielfortschritt, virtuelle Gegenstände, Werbung mit Belohnung, lokale Spielstände, Cloud-Spielstände, sofern angeboten, und In-App-Käufe.</li>
+            <li>Support und Kommunikation im Zusammenhang mit NoldCore-Spielen und -Diensten.</li>
+          </ul>
+          <p>
+            Wenn Sie ein NoldCore-Spiel aus dem Apple App Store, von Google Play oder einer anderen Vertriebsplattform herunterladen, gelten zusätzlich deren eigene Bedingungen, Zahlungs-, Erstattungs- und Kontoregeln. Widersprechen diese Plattformregeln den vorliegenden Bedingungen bei plattformspezifischen Angelegenheiten, können die Plattformregeln für die jeweilige Angelegenheit Vorrang haben.
+          </p>
+        </div>
+      </section>
+
+      <section id="license" aria-labelledby="license-title">
+        <div class="section-heading">
+          <h2 id="license-title">3. Beschränkte Lizenz</h2>
+        </div>
+
+        <div class="grid two-columns">
+          <article class="policy-card">
+            <h3>Ihre Nutzung des Spiels</h3>
+            <p>
+              NoldCore gewährt Ihnen eine persönliche, beschränkte, widerrufliche, nicht ausschließliche und nicht übertragbare Lizenz, das Spiel zu Ihrer privaten Unterhaltung herunterzuladen, zu installieren und zu nutzen, vorbehaltlich dieser Nutzungsbedingungen und der geltenden Plattformbedingungen.
+            </p>
+            <p>
+              Sie erwerben kein Eigentum am Spiel, am Quellcode, an Assets, Marken, Designs, Systemen, virtuellen Gegenständen oder sonstigen NoldCore-Inhalten.
+            </p>
+          </article>
+
+          <article class="policy-card">
+            <h3>Geistiges Eigentum</h3>
+            <p>
+              Alle NoldCore-Namen, Logos, Spielnamen, Spielsysteme, visuellen Assets, Audioinhalte, Texte, Benutzeroberflächendesigns und zugehörigen Materialien gehören NoldCore oder seinen Lizenzgebern, sofern nichts anderes angegeben ist.
+            </p>
+            <p>
+              Sie dürfen NoldCore-Spiele oder -Inhalte weder kopieren, verkaufen, weiterverbreiten, verändern, zurückentwickeln, daraus Assets extrahieren noch kommerziell verwerten, soweit dies nicht durch zwingendes Recht oder ausdrückliche schriftliche Erlaubnis gestattet ist.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="purchases" aria-labelledby="purchases-title">
+        <div class="section-heading">
+          <h2 id="purchases-title">4. In-App-Käufe</h2>
+        </div>
+
+        <div class="policy-card strong">
+          <p>
+            NoldCore-Spiele können optionale In-App-Käufe anbieten. Worldcoil bietet derzeit zwei nicht verbrauchbare Google-Play-Produkte an: Level Pack 01 (fünf Premium-Level) und Ad Free (entfernt Interstitial-Werbung, während Werbung mit Belohnung optional bleibt). Käufe für eine iOS-Version erfordern eine spätere Einrichtung im Apple App Store. Andere NoldCore-Spiele können andere Produkte anbieten.
+          </p>
+          <ul>
+            <li>Käufe werden über den Apple App Store, Google Play oder die jeweilige Vertriebsplattform abgewickelt.</li>
+            <li>NoldCore erhebt oder speichert Ihre Zahlungskartennummer, Bankkontodaten, Apple-ID-Passwörter, Google-Kontopasswörter oder vergleichbare Zahlungszugangsdaten des Stores nicht direkt.</li>
+            <li>Preise, Steuern, Zahlungsauthentifizierung, Kaufbelege, Rechnungen, Abrechnungssupport und Kontoregeln werden grundsätzlich vom jeweiligen Store verwaltet.</li>
+            <li>Erworbene digitale Inhalte werden ausschließlich zur Nutzung im jeweiligen NoldCore-Spiel bereitgestellt. Ihre ordnungsgemäße Nutzung kann das Spiel, Ihr Gerät, Ihr Plattformkonto und funktionierende Plattformdienste voraussetzen.</li>
+          </ul>
+          <p>Der aktuelle Preis und das genaue Angebot werden vor Abschluss eines Kaufs im jeweiligen Plattform-Store angezeigt.</p>
+        </div>
+      </section>
+
+      <section id="virtual-items" aria-labelledby="virtual-items-title">
+        <div class="section-heading">
+          <h2 id="virtual-items-title">5. Virtuelle Währungen, Spiel-Booster und Spielgegenstände</h2>
+        </div>
+
+        <div class="grid two-columns">
+          <article class="policy-card">
+            <h3>Kein realer Geldwert</h3>
+            <p>
+              Virtuelle Währungen, Spiel-Booster, Spielgegenstände, Belohnungen, Upgrades, Fortschrittsvorteile und vergleichbare digitale Inhalte haben keinen realen Geldwert. Sie sind weder Geld, elektronisches Geld, Kryptowährungen, Wertpapiere, Geschenkkarten noch Guthabenprodukte.
+            </p>
+            <p>
+              Sie können weder gegen Bargeld eingelöst noch außerhalb des Spiels übertragen, gegen Waren oder Dienstleistungen außerhalb des Spiels eingetauscht, an andere Spieler verkauft oder außerhalb des jeweiligen NoldCore-Spiels als Zahlungsmittel verwendet werden.
+            </p>
+          </article>
+
+          <article class="policy-card">
+            <h3>Ausschließlich im Spiel nutzbar</h3>
+            <p>
+              Digitale Inhalte werden ausschließlich zur Nutzung in dem Spiel lizenziert, in dem sie verdient oder erworben wurden, sofern NoldCore nicht ausdrücklich etwas anderes angibt.
+            </p>
+            <p>
+              Spielbalance, Gegenstandswerte, Booster-Effekte, Fortschrittssysteme und Belohnungshöhen können sich im Laufe der Zeit ändern, um das Gameplay zu verbessern, Fehler zu beheben, Missbrauch zu verhindern oder die langfristige Spielbalance zu unterstützen.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="refunds" aria-labelledby="refunds-title">
+        <div class="section-heading">
+          <h2 id="refunds-title">6. Erstattungen und Kaufsupport</h2>
+        </div>
+
+        <div class="policy-card">
+          <p>
+            Erstattungsanfragen für In-App-Käufe werden grundsätzlich von Apple, Google oder der jeweiligen Vertriebsplattform nach deren eigenen Erstattungsregeln und Verbraucherrichtlinien bearbeitet. Bitte nutzen Sie die Erstattungsmöglichkeiten des Stores, in dem Sie den Kauf vorgenommen haben.
+          </p>
+          <p>
+            NoldCore kann bei der Untersuchung von Bereitstellungsproblemen, fehlenden Kaufberechtigungen, Problemen bei der Wiederherstellung von Käufen oder vermuteten Kauffehlern helfen. Geben Sie für den Support Ihre Plattform, App-Version, den ungefähren Kaufzeitpunkt, den Produktnamen und relevante Transaktionsinformationen an. Senden Sie keine vollständigen Zahlungskartendaten oder Store-Kontopasswörter.
+          </p>
+          <p>
+            Soweit zwingendes Verbraucherrecht Ihnen weitere Rechte einräumt, bleiben diese durch die vorliegenden Bedingungen unberührt.
+          </p>
+        </div>
+      </section>
+
+      <section id="ads" aria-labelledby="ads-title">
+        <div class="section-heading">
+          <h2 id="ads-title">7. Werbung mit Belohnung und Spielbelohnungen</h2>
+        </div>
+
+        <div class="grid two-columns">
+          <article class="policy-card">
+            <h3>Optionale Werbung mit Belohnung</h3>
+            <p>
+              NoldCore-Spiele können optionale Werbung mit Belohnung anbieten. In Worldcoil kann eine solche Werbeanzeige die Fortsetzung eines Spieldurchlaufs ermöglichen. Die Fortsetzungsbelohnung wird erst gewährt, nachdem die Werbung ihren erfolgreichen Abschluss gemeldet hat. Andere Spiele können andere Belohnungen anbieten.
+            </p>
+            <p>
+              Belohnungen können ausbleiben oder sich verzögern, wenn der Werbeanbieter, die Netzwerkverbindung, der Plattformdienst oder die Spielsitzung den erfolgreichen Abschluss nicht bestätigen kann.
+            </p>
+          </article>
+
+          <article class="policy-card">
+            <h3>Keine garantierte Werbeverfügbarkeit</h3>
+            <p>
+              Werbung ist nicht jederzeit verfügbar. Die Verfügbarkeit kann von Ihrem Land, Gerät, Ihren Einwilligungsentscheidungen, dem Anzeigenbestand des Anbieters, Plattformregeln, technischen Beschränkungen oder Betrugspräventionssystemen abhängen.
+            </p>
+            <p>
+              NoldCore kann Werbebelohnungen begrenzen, anpassen oder entfernen, um Missbrauch zu verhindern, technische Probleme zu beheben, Plattformregeln einzuhalten oder das Spiel neu auszubalancieren.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="rules" aria-labelledby="rules-title">
+        <div class="section-heading">
+          <h2 id="rules-title">8. Faire Nutzung und Spielregeln</h2>
+        </div>
+
+        <div class="policy-card">
+          <p>Sie verpflichten sich, NoldCore-Spiele, Websites und Dienste nicht zu missbrauchen. Insbesondere dürfen Sie nicht:</p>
+          <ul>
+            <li>Schummeln, Fehler ausnutzen, Spielstände manipulieren, Käufe vortäuschen, den Abschluss belohnter Werbung fälschen oder Fortschrittssysteme umgehen.</li>
+            <li>Bots, Automatisierung, Skripte, modifizierte Clients, nicht autorisierte Werkzeuge, missbräuchlich eingesetzte Emulatoren oder andere Methoden verwenden, die faires Spiel oder die Integrität der Dienste beeinträchtigen.</li>
+            <li>Spielinhalte zurückentwickeln, dekompilieren, extrahieren, automatisiert auslesen, kopieren, weiterverkaufen oder weiterverbreiten, sofern dies nicht durch zwingendes Recht erlaubt ist.</li>
+            <li>Server, SDKs, Analysen, Werbesysteme, Kaufvalidierung, Cloud-Speicherung oder Sicherheitssysteme beeinträchtigen.</li>
+            <li>NoldCore-Dienste für rechtswidrige, schädliche, missbräuchliche, betrügerische oder rechtsverletzende Aktivitäten nutzen.</li>
+          </ul>
+          <p>
+            NoldCore kann den Zugang beschränken, betroffenen Fortschritt zurücksetzen, betrügerisch erlangte Gegenstände entfernen, Funktionen deaktivieren oder andere angemessene Maßnahmen treffen, wenn Missbrauch, Betrug oder technischer Missbrauch festgestellt wird.
+          </p>
+        </div>
+      </section>
+
+      <section id="availability" aria-labelledby="availability-title">
+        <div class="section-heading">
+          <h2 id="availability-title">9. Verfügbarkeit, Updates und Spielstände</h2>
+        </div>
+
+        <div class="grid">
+          <article class="policy-card">
+            <h3>Verfügbarkeit</h3>
+            <p>NoldCore ist bestrebt, seine Spiele und Websites verfügbar zu halten. Die Verfügbarkeit wird jedoch nicht garantiert. Dienste können durch Wartung, Plattformausfälle, SDK-Probleme, Netzwerk- oder Geräteprobleme sowie Ereignisse höherer Gewalt unterbrochen werden.</p>
+          </article>
+
+          <article class="policy-card">
+            <h3>Updates</h3>
+            <p>NoldCore kann Funktionen, Belohnungen, Booster, Gegenstandswerte, Spielsysteme, Oberflächen, SDKs und technische Anforderungen im Laufe der Zeit aktualisieren, neu ausbalancieren, korrigieren, hinzufügen, entfernen oder ändern.</p>
+          </article>
+
+          <article class="policy-card">
+            <h3>Spielstände</h3>
+            <p>Lokale Spielstände und Cloud-Spielstände in Spielen, die diese anbieten, können durch Gerätewechsel, App-Löschung, Änderungen des Plattformkontos, technische Probleme, beschädigte Dateien, nicht unterstützte Versionen oder vom Nutzer veranlasste Rücksetzungen beeinträchtigt werden. Schützen Sie Ihr Plattformkonto und Ihr Gerät.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="liability" aria-labelledby="liability-title">
+        <div class="section-heading">
+          <h2 id="liability-title">10. Haftung und Verbraucherrechte</h2>
+        </div>
+
+        <div class="policy-card notice">
+          <strong>Verbraucherrechte bleiben bestehen</strong>
+          <p>
+            Diese Nutzungsbedingungen beschränken keine zwingenden Rechte, die gesetzlich nicht ausgeschlossen werden können, einschließlich gesetzlicher Verbraucherrechte, Gewährleistungsrechte, der Haftung für Vorsatz oder grobe Fahrlässigkeit, soweit anwendbar, der Haftung für Verletzungen des Lebens, des Körpers oder der Gesundheit, soweit anwendbar, sowie der Rechte aus zwingendem Plattform- oder örtlichem Recht.
+          </p>
+          <p>
+            Im größtmöglichen gesetzlich zulässigen Umfang haftet NoldCore nicht für mittelbare Schäden, entgangene Gewinne, Datenverlust, Verlust von Spielfortschritt, Plattformausfälle, Ausfälle von Drittanbieterdiensten, nicht verfügbare Werbung, nicht verfügbare Store-Dienste oder Probleme durch nicht unterstützte Geräte, veränderte Software, Missbrauch oder Umstände außerhalb der zumutbaren Kontrolle von NoldCore.
+          </p>
+        </div>
+      </section>
+
+      <section id="privacy" aria-labelledby="privacy-title">
+        <div class="section-heading">
+          <h2 id="privacy-title">11. Datenschutz</h2>
+        </div>
+
+        <div class="policy-card">
+          <p>
+            Informationen zur Datenverarbeitung in Worldcoil finden Sie in der <a href="/de/worldcoil/privacy-policy.html">Worldcoil-Datenschutzerklärung</a>. Die <a href="/de/cargoportidle/privacy-policy.html">allgemeine NoldCore-Datenschutzerklärung</a> gilt für andere NoldCore-Spiele und -Dienste.
+          </p>
+        </div>
+      </section>
+
+      <section id="changes" aria-labelledby="changes-title">
+        <div class="section-heading">
+          <h2 id="changes-title">12. Änderungen dieser Nutzungsbedingungen</h2>
+        </div>
+
+        <div class="policy-card">
+          <p>
+            NoldCore kann diese Nutzungsbedingungen von Zeit zu Zeit aktualisieren, beispielsweise bei Änderungen an Spielen, Funktionen, SDKs, Stores, Monetarisierungsfunktionen, rechtlichen Anforderungen oder Unternehmensangaben.
+          </p>
+          <p>
+            Das Datum „Zuletzt aktualisiert“ oben auf dieser Seite zeigt, wann diese Nutzungsbedingungen zuletzt geändert wurden. Wesentliche Änderungen können, soweit erforderlich, im Spiel, auf der Website, durch Plattformmitteilungen oder auf andere geeignete Weise mitgeteilt werden.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <div class="section-heading">
+          <h2 id="contact-title">13. Kontakt</h2>
+        </div>
+
+        <div class="grid two-columns">
+          <article class="card">
+            <strong>Support</strong>
+            <p><a href="mailto:support@noldcore.com">Support kontaktieren</a></p>
+          </article>
+          <article class="card">
+            <strong>Datenschutz</strong>
+            <p><a href="mailto:privacy@noldcore.com">Datenschutzanfrage stellen</a></p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>© <span id="year"></span> NoldCore. Alle Rechte vorbehalten.</div>
+      <div class="footer-links">
+        <a href="/de/">Startseite</a>
+        <a href="/de/cargoportidle/privacy-policy.html">Datenschutzerklärung</a>
+        <a href="mailto:support@noldcore.com">Support</a>
+        <a href="mailto:privacy@noldcore.com">Datenschutz</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
