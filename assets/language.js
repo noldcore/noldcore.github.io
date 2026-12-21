@@ -1,6 +1,7 @@
 (() => {
   const storageKey = 'noldcore-language';
   const pageLanguage = document.documentElement.lang;
+  const isLanguageEntry = document.documentElement.hasAttribute('data-language-entry');
   const currentUrl = new URL(window.location.href);
   const requestedLanguage = currentUrl.searchParams.get('lang');
   const isSupported = (language) => language === 'de' || language === 'en';
@@ -28,21 +29,21 @@
     } catch {
       // Keep the explicit selection in the URL if it cannot be saved.
     }
+  }
 
-    if (requestedLanguage !== pageLanguage) {
-      window.location.replace(languageUrl(requestedLanguage));
-      return;
-    }
-  } else if (pageLanguage === 'en') {
-    // Existing English URLs also serve as the automatic entry points.
-    // A direct link to a German translation always opens that translation.
+  if (isLanguageEntry) {
+    // Only the root and legacy entry pages choose a language automatically.
+    // Localized URLs always open the language they identify.
     const browserLanguage = navigator.language || navigator.languages?.[0] || '';
     const defaultLanguage = /^de(?:-(?:DE|AT|CH))?$/i.test(browserLanguage) ? 'de' : 'en';
     const targetLanguage = isSupported(preferredLanguage) ? preferredLanguage : defaultLanguage;
-    if (targetLanguage !== pageLanguage) {
-      window.location.replace(languageUrl(targetLanguage));
-      return;
-    }
+    window.location.replace(languageUrl(targetLanguage));
+    return;
+  }
+
+  if (isSupported(requestedLanguage) && requestedLanguage !== pageLanguage) {
+    window.location.replace(languageUrl(requestedLanguage));
+    return;
   }
 
   function updateLanguageLinks() {

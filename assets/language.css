@@ -65,3 +65,58 @@ html[lang="de"] h3 {
     line-height: 1;
   }
 }
+
+.language-entry {
+  --text: #edf6ff;
+  --muted: #96a8bd;
+  --blue-2: #55b7ff;
+  --line: rgba(116, 185, 255, 0.18);
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 16px;
+  color: var(--text);
+  background: #07111f;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  text-align: center;
+}
+
+.language-entry-card {
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+  max-width: 480px;
+  padding: 32px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: rgba(13, 28, 50, 0.72);
+}
+
+.language-entry-card img {
+  object-fit: contain;
+}
+
+.language-entry-card h1 {
+  margin: 0;
+  font-size: clamp(1.3rem, 5vw, 2rem);
+  overflow-wrap: anywhere;
+}
+
+.language-entry-card h1 span {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.85em;
+}
+
+.language-entry-card .language-switch {
+  margin: 0;
+}
+
+.language-entry-card .language-switch a {
+  min-height: 44px;
+  padding: 0 16px;
+  text-decoration: none;
+}
